@@ -1,8 +1,55 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Location dashboard</title><link rel="stylesheet" href="/style.css"></head>
-<body><main class="shell"><section class="card wide"><div class="brand"><span class="pin">●</span> PINPOINT</div><p class="eyebrow">PRIVATE DASHBOARD</p><h1>Shared <span>location</span></h1>
-<p class="muted">This dashboard updates when the recipient has accepted and is sharing their location.</p>
-<div id="state" class="status">Checking sharing status…</div><div id="location" class="location hidden"></div>
-<div id="mapWrap" class="mapwrap hidden"><iframe id="map" title="Shared location map" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
-<p id="updated" class="muted"></p><button id="stopBtn" class="secondary">Revoke this sharing link</button>
-<p class="small muted">Keep this dashboard link private. Anyone with it can view the shared location.</p>
-</section></main><script src="/dashboard.js"></script></body></html>
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Location dashboard</title>
+  <link rel="stylesheet" href="/style.css">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+  <style>
+    #map {
+      width: 100%;
+      height: 420px;
+      border-radius: 12px;
+    }
+    .mapwrap {
+      overflow: hidden;
+    }
+  </style>
+</head>
+<body>
+  <main class="shell">
+    <section class="card wide">
+      <div class="brand"><span class="pin">●</span> PINPOINT</div>
+      <p class="eyebrow">PRIVATE DASHBOARD</p>
+      <h1>Shared <span>location</span></h1>
+
+      <p class="muted">
+        This dashboard updates when the recipient has accepted and is sharing their location.
+      </p>
+
+      <div id="state" class="status">Checking sharing status…</div>
+      <div id="location" class="location hidden"></div>
+
+      <div id="mapWrap" class="mapwrap hidden">
+        <div id="map"></div>
+      </div>
+
+      <p id="updated" class="muted"></p>
+      <p id="checked" class="small muted"></p>
+
+      <button id="stopBtn" class="secondary">
+        Revoke this sharing link
+      </button>
+
+      <p class="small muted">
+        Keep this dashboard link private. Anyone with it can view the shared location.
+      </p>
+    </section>
+  </main>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="/dashboard.js"></script>
+</body>
+</html>
