@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pinpoint — Location Sharing</title><link rel="stylesheet" href="/style.css"></head>
+<body><main class="shell"><section class="card">
+<div class="brand"><span class="pin">●</span> PINPOINT</div>
+<p class="eyebrow">LOCATION SHARING</p><h1>Share a location, <span>with permission.</span></h1>
+<p class="muted">Create a one-time link and open WhatsApp to send it. The recipient chooses whether to share their device location.</p>
+<form id="createForm"><label for="phone">Recipient's WhatsApp number</label>
+<input id="phone" type="tel" placeholder="+2507XXXXXXXX" autocomplete="tel" required>
+<small>Include country code, for example +250 for Rwanda.</small>
+<button type="submit" id="createBtn">Generate sharing link</button></form>
+<div id="result" class="result hidden"></div>
+<div class="notice"><strong>Privacy notice</strong><p>Entering a phone number does not locate a device. Location is shared only after the recipient opens the link, accepts the request, and grants browser GPS permission. The link expires after 24 hours.</p></div>
+</section><footer>PINPOINT · Consent-based location sharing</footer></main>
+<script src="/main.js"></script></body></html>
